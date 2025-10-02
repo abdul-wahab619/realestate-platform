@@ -1,3 +1,4 @@
+@import "tailwindcss";
 @import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,500&family=Raleway&family=Rufina:wght@700&display=swap");
 
 * {
@@ -24,12 +25,12 @@ h2 {
 h3 {
   font-size: 44px;
   font-family: "Rufina", serif;
-  text-align: center;
+  /* text-align: center; */
 }
 h4 {
   font-size: 32px;
   font-family: "Rufina", serif;
-  text-align: center;
+  /* text-align: center; */
 }
 h5 {
   font-size: 24px;
